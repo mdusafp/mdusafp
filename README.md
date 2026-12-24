@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-[mdusafp.github.io](mdusafp.github.io)
+[mdusafp.github.io](https://mdusafp.github.io)
 
 My name is Vadim Maliutin, currently I'm Senior Software Engineer at [Apple](https://www.apple.com) based in London, United Kingdom
 
